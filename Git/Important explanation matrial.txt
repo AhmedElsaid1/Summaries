@@ -1,0 +1,27 @@
+📓 My Knowledge Vault (NotebookLM):
+ I leveraged this tool to distill and logically organize the dense concepts from the book and auxiliary sources into a cohesive, intelligent workspace.
+🔗https://notebooklm.google.com/notebook/045ba039-d803-40fe-8b23-4b863fa08eda
+
+📓The readable version of pro git book :
+🔗 https://git-scm.com/book/en/v2
+
+📘 The Foundational Text (Pro Git):
+The definitive, authoritative guide that formed the absolute bedrock of this theoretical journey.
+
+🎥 Applied Mechanics ("شخبط وانت متطمن" Course): A brilliant, practical breakdown by *بالعربي Big Data* that demystified complex commands and brought them into the realm of live, tactical application.
+🔗https://m.youtube.com/watch?hl=ar-EG&v=Q6G-J54vgKc&feature=youtu.be
+
+
+🎨 The Conceptual Canvas (A Visual Git Reference):Mark Lodato’s masterful visual representation that translates abstract, under-the-hood commands into lucid, interactive mental models.
+🔗https://marklodato.github.io/visual-git-guide/index-en.html?hl=ar-001
+
+
+📱 Tactical Reinforcement (Git in Practice App):An interactive mobile application that brilliantly transforms downtime into productive, hands-on study sessions, reinforcing command structures and simulated workflows on the go.
+🔗 https://play.google.com/store/apps/details?id=com.amineabboui.gitinpractice
+
+
+📄 Tactical Retrieval (Cheat Sheets): The indispensable, quick-reference summaries that keep daily operations swift and frictionless in a fast-paced environment.
+🔗https://education.github.com/git-cheat-sheet-education.pdf?hl=ar-001
+
+ | 🔗 https://git-scm.com/cheat-sheet?hl=ar-001
+Mastering tools like Git is not merely a professional luxury; it is a fundamental commitment to rigorous, structural integrity in software engineering
